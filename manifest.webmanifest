@@ -1,0 +1,14 @@
+{
+  "id": "./",
+  "name": "NP AD SHIELD",
+  "short_name": "AD SHIELD",
+  "description": "NP AD SHIELD protection dashboard",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101116",
+  "theme_color": "#101116",
+  "icons": [
+    {"src":"./icons/shield.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}

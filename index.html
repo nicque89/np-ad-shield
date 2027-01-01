@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101116">
+<meta name="description" content="NP AD SHIELD — simple web protection controls and guidance.">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icons/shield.svg" type="image/svg+xml">
+<title>NP AD SHIELD</title>
+<style>
+:root{color-scheme:dark;--bg:#101116;--panel:#1a1c25;--line:#303440;--pink:#ed5aa6;--muted:#a5a8b3}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f7f7fa;font:16px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{padding:28px 20px 20px;background:linear-gradient(145deg,#202331,#11131a);border-bottom:1px solid var(--line)}
+.brand{font-size:12px;letter-spacing:2px;color:var(--pink);font-weight:800}.title{font-size:30px;font-weight:850;margin:8px 0}.sub{color:var(--muted);line-height:1.5}
+main{max-width:720px;margin:auto;padding:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px;margin:14px 0}.card h2{font-size:18px;margin:0 0 10px}.status{display:inline-flex;align-items:center;gap:8px;color:#f7d88b;font-size:13px;font-weight:700}.dot{width:9px;height:9px;border-radius:50%;background:#e3b64e}.muted{color:var(--muted);line-height:1.55;font-size:14px}.action{display:block;width:100%;border:0;border-radius:12px;background:var(--pink);color:#160d14;font-weight:800;padding:14px;margin-top:12px;font-size:15px}.row{display:flex;justify-content:space-between;gap:12px;align-items:center}.pill{border:1px solid var(--line);border-radius:99px;padding:5px 10px;color:var(--muted);font-size:12px}footer{text-align:center;color:#777d89;font-size:12px;padding:22px}
+</style>
+</head>
+<body>
+<header><div class="brand">N.P TOYS &amp; HOBBY PRESENTS</div><div class="title">NP AD SHIELD</div><div class="sub">A simple protection dashboard for a cleaner web experience.</div></header>
+<main>
+<section class="card"><div class="row"><h2>Protection status</h2><span class="pill">PWA V1.0</span></div><div class="status"><span class="dot"></span> Dashboard ready · filtering not active</div><p class="muted">This web app is installed from your browser. It does not currently filter network traffic or control ads inside other iPhone apps.</p></section>
+<section class="card"><h2>Safari protection</h2><p class="muted">Safari content blockers are separate iOS extensions. A Home Screen web app cannot switch them on or block Safari requests by itself. We will keep this dashboard honest and add supported features in later versions.</p></section>
+<section class="card"><h2>Game ads — important</h2><p class="muted">iOS does not let an ordinary app press Skip or X in another app, shorten a video ad to five seconds, remove the publisher's close-button delay, or fake a rewarded-ad completion. Blocking ad domains may also stop a game or its rewards from working.</p></section>
+<section class="card"><h2>Install on iPhone</h2><p class="muted">Open this page in Safari, tap Share, then choose “Add to Home Screen”.</p><button class="action" id="installHelp">Show install steps</button><p class="muted" id="installText" hidden>In Safari: Share → Add to Home Screen → Add.</p></section>
+</main>
+<footer>NP AD SHIELD · V1.0 · GitHub Pages</footer>
+<script>
+if ("serviceWorker" in navigator) window.addEventListener("load",()=>navigator.serviceWorker.register("./service-worker.js").catch(()=>{}));
+document.getElementById("installHelp").addEventListener("click",()=>{const p=document.getElementById("installText");p.hidden=!p.hidden});
+</script>
+</body></html>

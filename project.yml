@@ -1,0 +1,38 @@
+name: NPAdShield
+options:
+  bundleIdPrefix: com.nptoys
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  NPAdShield:
+    type: application
+    platform: iOS
+    sources:
+      - path: NPAdShield
+        excludes:
+          - "Resources/**"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.nptoys.NPAdShield
+        INFOPLIST_KEY_CFBundleDisplayName: NP AD SHIELD
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        SWIFT_VERSION: 5.0
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
+    dependencies:
+      - target: NPAdShieldContentBlocker
+        embed: true
+  NPAdShieldContentBlocker:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: SafariContentBlocker
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.nptoys.NPAdShield.ContentBlocker
+        INFOPLIST_KEY_CFBundleDisplayName: NP Shield Blocker
+        INFOPLIST_KEY_NSExtension_NSExtensionPointIdentifier: com.apple.Safari.content-blocker
+        INFOPLIST_KEY_NSExtension_NSExtensionPrincipalClass: "$(PRODUCT_MODULE_NAME).RequestHandler"
+        SWIFT_VERSION: 5.0
+        GENERATE_INFOPLIST_FILE: YES
+        APPLICATION_EXTENSION_API_ONLY: YES

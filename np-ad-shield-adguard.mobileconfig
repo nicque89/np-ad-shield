@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>PayloadContent</key>
+  <array>
+    <dict>
+      <key>DNSSettings</key>
+      <dict>
+        <key>DNSProtocol</key>
+        <string>HTTPS</string>
+        <key>ServerURL</key>
+        <string>https://dns.adguard-dns.com/dns-query</string>
+      </dict>
+      <key>PayloadDescription</key>
+      <string>Encrypted DNS using AdGuard Public DNS to block many known advertising, tracking, and phishing domains.</string>
+      <key>PayloadDisplayName</key>
+      <string>NP AD SHIELD — AdGuard DNS</string>
+      <key>PayloadIdentifier</key>
+      <string>com.nptoys.npadshield.dns</string>
+      <key>PayloadType</key>
+      <string>com.apple.dnsSettings.managed</string>
+      <key>PayloadUUID</key>
+      <string>8B1A3D7E-4F2C-4A91-9D6B-2E7C5A0F1B83</string>
+      <key>PayloadVersion</key>
+      <integer>1</integer>
+    </dict>
+  </array>
+  <key>PayloadDescription</key>
+  <string>Optional encrypted DNS profile for NP AD SHIELD. Uses AdGuard Public DNS default filtering.</string>
+  <key>PayloadDisplayName</key>
+  <string>NP AD SHIELD DNS Protection</string>
+  <key>PayloadIdentifier</key>
+  <string>com.nptoys.npadshield.profile</string>
+  <key>PayloadOrganization</key>
+  <string>N.P TOYS &amp; HOBBY</string>
+  <key>PayloadRemovalDisallowed</key>
+  <false/>
+  <key>PayloadType</key>
+  <string>Configuration</string>
+  <key>PayloadUUID</key>
+  <string>F2C8A61D-7B34-4E90-A5D1-9C6E3B8F2047</string>
+  <key>PayloadVersion</key>
+  <integer>1</integer>
+</dict>
+</plist>

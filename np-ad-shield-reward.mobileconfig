@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>PayloadContent</key>
+  <array>
+    <dict>
+      <key>DNSSettings</key>
+      <dict>
+        <key>DNSProtocol</key>
+        <string>HTTPS</string>
+        <key>ServerURL</key>
+        <string>https://cloudflare-dns.com/dns-query</string>
+      </dict>
+      <key>PayloadDescription</key>
+      <string>Unfiltered encrypted DNS for apps and games that require advertising or rewarded video services.</string>
+      <key>PayloadDisplayName</key>
+      <string>NP AD SHIELD — Reward Mode</string>
+      <key>PayloadIdentifier</key>
+      <string>com.nptoys.npadshield.rewarddns</string>
+      <key>PayloadType</key>
+      <string>com.apple.dnsSettings.managed</string>
+      <key>PayloadUUID</key>
+      <string>5D8A2C41-91F7-4B63-8E20-7A4C6D9F1032</string>
+      <key>PayloadVersion</key>
+      <integer>1</integer>
+    </dict>
+  </array>
+  <key>PayloadDescription</key>
+  <string>NP AD SHIELD Reward Mode — unfiltered encrypted DNS using Cloudflare 1.1.1.1.</string>
+  <key>PayloadDisplayName</key>
+  <string>NP AD SHIELD Reward Mode</string>
+  <key>PayloadIdentifier</key>
+  <string>com.nptoys.npadshield.rewardprofile</string>
+  <key>PayloadOrganization</key>
+  <string>N.P TOYS &amp; HOBBY</string>
+  <key>PayloadRemovalDisallowed</key>
+  <false/>
+  <key>PayloadType</key>
+  <string>Configuration</string>
+  <key>PayloadUUID</key>
+  <string>7A3E9B12-4C65-4D81-AF20-6B8C1D3E5F70</string>
+  <key>PayloadVersion</key>
+  <integer>1</integer>
+</dict>
+</plist>
